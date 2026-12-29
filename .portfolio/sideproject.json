@@ -1,0 +1,14 @@
+{
+  "id": "animanga-exporter",
+  "title": "AniManga Exporter",
+  "kind": "Data Tool & Web App",
+  "year": "2026",
+  "summary": "Extracts, analyzes, and backs up public MyAnimeList and AniList libraries to CSV, JSON, MAL XML, Notion CSV, Mihon, and PNG.",
+  "stack": ["React 19", "TypeScript", "Netlify Functions", "Tailwind"],
+  "image": "../figures/animanga_live.png",
+  "imageAlt": "Live screenshot of AniManga Scraper and Exporter showing the MyAnimeList and AniList extraction workspace",
+  "isLogoMark": false,
+  "repoUrl": "https://github.com/RustyUjjwal/AniManga-Exporter-and-Scraper",
+  "demoUrl": "https://animanga-exporter.netlify.app",
+  "demoLabel": "Live App"
+}
